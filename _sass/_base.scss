@@ -1425,3 +1425,19 @@ html:not([data-lang="ko"]) .lang-ko {
     margin-bottom: 0.25rem;
   }
 }
+
+// ---- Collapsible pre-2024 publications ----
+.pub-previous {
+  margin-top: 2rem;
+  summary {
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--global-text-color-light);
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+  .publications {
+    margin-top: 1rem;
+  }
+}

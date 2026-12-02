@@ -20,8 +20,14 @@ nav_order: 2
 <div class="tab-content pub-tab-content">
   <div class="tab-pane fade show active" id="international" role="tabpanel" aria-labelledby="tab-international">
     <div class="publications">
-      {% bibliography --query @*[category=international] %}
+      {% bibliography --query @*[category=international && year >= 2024] %}
     </div>
+    <details class="pub-previous">
+      <summary><span class="lang-en">Previous SSWU (– 2023)</span><span class="lang-ko">Previous SSWU (– 2023)</span></summary>
+      <div class="publications">
+        {% bibliography --query @*[category=international && year <= 2023] %}
+      </div>
+    </details>
   </div>
   <div class="tab-pane fade" id="domestic" role="tabpanel" aria-labelledby="tab-domestic">
     <div class="publications">

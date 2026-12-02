@@ -29,18 +29,7 @@ Our research lies at the intersection of **applied cryptography** and **cryptana
   most notably _lattice problems_ such as LWE with small or sparse secrets.
   Understanding how hard these problems really are is essential for choosing safe and efficient parameters.
 
-<div class="recruiting-box">
-  <h4>📢 We are recruiting!</h4>
-  <p>
-    We are always looking for motivated students who want to work on cryptography and privacy-enhancing technologies:
-    <b>graduate students (M.S. / Ph.D.)</b> and <b>undergraduate interns</b>.
-    A background in mathematics, computer science, or security is welcome, and no prior experience in cryptography is required.
-  </p>
-  <p class="mb-0">
-    If you are interested, please send an e-mail to <b>yongha DOT son AT sungshin.ac.kr</b>
-    with a short introduction. See the <a href="/people/">People</a> page for the current members.
-  </p>
-</div>
+If you are interested in joining our lab, please send an e-mail to <b>yongha DOT son AT sungshin.ac.kr</b> with a short introduction.
 
 </div>
 
@@ -61,16 +50,6 @@ Our research lies at the intersection of **applied cryptography** and **cryptana
   _격자 문제_ 의 구체적인 안전성을 분석합니다.
   이 문제들이 실제로 얼마나 어려운지를 이해하는 것은 안전하면서도 효율적인 파라미터를 고르는 데 필수적입니다.
 
-<div class="recruiting-box">
-  <h4>📢 연구실 학생을 모집합니다!</h4>
-  <p>
-    암호학과 프라이버시 강화 기술에 관심 있는 <b>대학원생(석사 / 박사)</b>과 <b>학부 인턴</b>을 상시 모집합니다.
-    수학, 컴퓨터과학, 보안 관련 배경이면 환영하며, 암호학을 미리 공부했을 필요는 없습니다.
-  </p>
-  <p class="mb-0">
-    관심 있는 분은 간단한 자기소개와 함께 <b>yongha DOT son AT sungshin.ac.kr</b> 로 메일 주세요.
-    현재 구성원은 <a href="/people/">People</a> 페이지에서 볼 수 있습니다.
-  </p>
-</div>
+연구실에 관심 있는 분은 간단한 자기소개와 함께 <b>yongha DOT son AT sungshin.ac.kr</b> 로 메일 주세요.
 
 </div>

@@ -11,18 +11,15 @@ nav_order: 1
 ## Advisor
 
 <div class="row people-advisor">
-  <div class="col-sm-3 mb-3">
-    {% include figure.liquid loading="eager" path="assets/img/yongha.png" class="img-fluid rounded z-depth-1" alt="Yongha Son" %}
-  </div>
-  <div class="col-sm-9">
+  <div class="col-12">
     <h4 class="mt-0">Yongha Son (손용하)</h4>
     <p class="mb-2">
       Assistant Professor<br>
       Department of Convergence Security Engineering, Sungshin Women's University<br>
       Room 829, Bldg. Crystal B<br>
       <i class="fa-solid fa-envelope"></i> yongha DOT son AT sungshin.ac.kr<br>
-      <a href="/assets/pdf/Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Curriculum Vitae (PDF)</a> &middot;
-      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i> Google Scholar</a>
+      <a href="/assets/pdf/Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Curriculum Vitae (PDF)</a>
+      {% if site.scholar_userid %}&middot; <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i> Google Scholar</a>{% endif %}
     </p>
     <p>
       Yongha Son is an Assistant Professor at Sungshin Women's University since March 2024.
@@ -51,7 +48,6 @@ nav_order: 1
 
 - **Gaeun Kim**
 - **Yujeong An**
-- **Goeun Lee**
 - **Mingyo Chang**
 
 <details class="past-members">
@@ -64,6 +60,7 @@ nav_order: 1
   {% endcomment %}
   <h6>Undergraduate</h6>
   <ul>
+    <li>Goeun Lee</li>
     <li>Sieun Park</li>
     <li>Yujeong Sung</li>
     <li>Minji Kim</li>
@@ -77,18 +74,15 @@ nav_order: 1
 ## 지도교수
 
 <div class="row people-advisor">
-  <div class="col-sm-3 mb-3">
-    {% include figure.liquid loading="eager" path="assets/img/yongha.png" class="img-fluid rounded z-depth-1" alt="손용하" %}
-  </div>
-  <div class="col-sm-9">
+  <div class="col-12">
     <h4 class="mt-0">손용하 (Yongha Son)</h4>
     <p class="mb-2">
       조교수<br>
       성신여자대학교 융합보안공학과<br>
       수정캠퍼스 B동 829호<br>
       <i class="fa-solid fa-envelope"></i> yongha DOT son AT sungshin.ac.kr<br>
-      <a href="/assets/pdf/Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> 이력서 (CV, PDF)</a> &middot;
-      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i> Google Scholar</a>
+      <a href="/assets/pdf/Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> 이력서 (CV, PDF)</a>
+      {% if site.scholar_userid %}&middot; <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i> Google Scholar</a>{% endif %}
     </p>
     <p>
       2024년 3월부터 성신여자대학교 조교수로 재직 중입니다.
@@ -115,7 +109,6 @@ nav_order: 1
 
 - **Gaeun Kim**
 - **Yujeong An**
-- **Goeun Lee**
 - **Mingyo Chang**
 
 <details class="past-members">
@@ -128,6 +121,7 @@ nav_order: 1
   {% endcomment %}
   <h6>학부</h6>
   <ul>
+    <li>Goeun Lee</li>
     <li>Sieun Park</li>
     <li>Yujeong Sung</li>
     <li>Minji Kim</li>
