@@ -1441,3 +1441,21 @@ html:not([data-lang="ko"]) .lang-ko {
     margin-top: 1rem;
   }
 }
+
+// ---- Numbered publication entries ([1], [2], ... per tab) ----
+.pub-tab-content .tab-pane {
+  counter-reset: pub;
+}
+.pub-tab-content ol.bibliography > li {
+  position: relative;
+  padding-left: 2.6rem;
+  counter-increment: pub;
+  &::before {
+    content: "[" counter(pub) "]";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 500;
+    color: var(--global-text-color-light);
+  }
+}

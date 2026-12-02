@@ -39,15 +39,15 @@ nav_order: 1
 
 ## Graduate Students
 
-- **Taehun Kang**, Ph.D. student (co-advised with Prof. Changmin Lee)
-- **Hyun Ji Kwag**, Ph.D. student (co-advised with Prof. Changmin Lee)
-- **Junhyuk Kwon**, Integrated Ph.D. student (co-advised with Prof. Changmin Lee)
+- **Taehun Kang** (강태훈), Ph.D. student (co-advised with <a href="https://pqsnc.korea.ac.kr/home" target="_blank" rel="noopener noreferrer">Prof. Changmin Lee</a>)
+- **Hyun Ji Kwag** (곽현지), Ph.D. student (co-advised with <a href="https://pqsnc.korea.ac.kr/home" target="_blank" rel="noopener noreferrer">Prof. Changmin Lee</a>)
+- **Junhyuk Kwon** (권준혁), Integrated Ph.D. student (co-advised with <a href="https://pqsnc.korea.ac.kr/home" target="_blank" rel="noopener noreferrer">Prof. Changmin Lee</a>)
 
 ## Undergraduate Students
 
-- **Gaeun Kim**
-- **Yujeong An**
-- **Mingyo Chang**
+- **Gaeun Kim** (김가은)
+- **Yujeong An** (안유정)
+- **Mingyo Chang** (장민교)
 
 <details class="past-members">
   <summary>Past Members</summary>
@@ -59,10 +59,10 @@ nav_order: 1
   {% endcomment %}
   <h6>Undergraduate</h6>
   <ul>
-    <li>Goeun Lee</li>
-    <li>Sieun Park</li>
-    <li>Yujeong Sung</li>
-    <li>Minji Kim</li>
+    <li>Goeun Lee (이고은)</li>
+    <li>Sieun Park (박시은)</li>
+    <li>Yujeong Sung (성유정)</li>
+    <li>Minji Kim (김민지)</li>
   </ul>
 </details>
 
@@ -99,15 +99,15 @@ nav_order: 1
 
 ## 대학원생
 
-- **Taehun Kang**, 박사과정 (이창민 교수와 공동 지도)
-- **Hyun Ji Kwag**, 박사과정 (이창민 교수와 공동 지도)
-- **Junhyuk Kwon**, 석박사통합과정 (이창민 교수와 공동 지도)
+- **강태훈** (Taehun Kang), 박사과정 (<a href="https://pqsnc.korea.ac.kr/home" target="_blank" rel="noopener noreferrer">이창민 교수</a>와 공동 지도)
+- **곽현지** (Hyun Ji Kwag), 박사과정 (<a href="https://pqsnc.korea.ac.kr/home" target="_blank" rel="noopener noreferrer">이창민 교수</a>와 공동 지도)
+- **권준혁** (Junhyuk Kwon), 석박사통합과정 (<a href="https://pqsnc.korea.ac.kr/home" target="_blank" rel="noopener noreferrer">이창민 교수</a>와 공동 지도)
 
 ## 학부생
 
-- **Gaeun Kim**
-- **Yujeong An**
-- **Mingyo Chang**
+- **김가은** (Gaeun Kim)
+- **안유정** (Yujeong An)
+- **장민교** (Mingyo Chang)
 
 <details class="past-members">
   <summary>이전 구성원</summary>
@@ -119,10 +119,10 @@ nav_order: 1
   {% endcomment %}
   <h6>학부</h6>
   <ul>
-    <li>Goeun Lee</li>
-    <li>Sieun Park</li>
-    <li>Yujeong Sung</li>
-    <li>Minji Kim</li>
+    <li>이고은 (Goeun Lee)</li>
+    <li>박시은 (Sieun Park)</li>
+    <li>성유정 (Yujeong Sung)</li>
+    <li>김민지 (Minji Kim)</li>
   </ul>
 </details>
 

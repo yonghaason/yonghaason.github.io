@@ -29,6 +29,10 @@ Our research lies at the intersection of **applied cryptography** and **cryptana
   most notably _lattice problems_ such as LWE with small or sparse secrets.
   Understanding how hard these problems really are is essential for choosing safe and efficient parameters.
 
+---
+
+### Join Us
+
 If you are interested in joining our lab, please send an e-mail to <b>yongha DOT son AT sungshin.ac.kr</b> with a short introduction.
 
 </div>
@@ -49,6 +53,10 @@ If you are interested in joining our lab, please send an e-mail to <b>yongha DOT
   현대 (양자내성) 암호가 기반으로 삼는 어려운 문제들, 특히 작은 비밀키나 희소 비밀키를 갖는 LWE와 같은
   _격자 문제_ 의 구체적인 안전성을 분석합니다.
   이 문제들이 실제로 얼마나 어려운지를 이해하는 것은 안전하면서도 효율적인 파라미터를 고르는 데 필수적입니다.
+
+---
+
+### 연구실 지원
 
 연구실에 관심 있는 분은 간단한 자기소개와 함께 <b>yongha DOT son AT sungshin.ac.kr</b> 로 메일 주세요.
 
