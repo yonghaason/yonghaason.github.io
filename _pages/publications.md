@@ -38,6 +38,15 @@ nav_order: 2
 </div>
 
 <script>
+  // Reverse numbering per tab: the newest entry (top) gets the highest number,
+  // counting across the visible list and the folded "Previous" list.
+  document.querySelectorAll('.pub-tab-content .tab-pane').forEach(function (pane) {
+    var items = pane.querySelectorAll('ol.bibliography > li');
+    items.forEach(function (li, i) {
+      li.setAttribute('data-num', items.length - i);
+    });
+  });
+
   // Lightweight tab switching (no jQuery/Bootstrap JS dependency)
   document.querySelectorAll('.pub-tabs .nav-link').forEach(function (tab) {
     tab.addEventListener('click', function (e) {

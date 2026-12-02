@@ -1442,16 +1442,12 @@ html:not([data-lang="ko"]) .lang-ko {
   }
 }
 
-// ---- Numbered publication entries ([1], [2], ... per tab) ----
-.pub-tab-content .tab-pane {
-  counter-reset: pub;
-}
+// ---- Numbered publication entries ([N] ... [1], newest first; numbers set by the script on the publications page) ----
 .pub-tab-content ol.bibliography > li {
   position: relative;
   padding-left: 2.6rem;
-  counter-increment: pub;
   &::before {
-    content: "[" counter(pub) "]";
+    content: "[" attr(data-num) "]";
     position: absolute;
     left: 0;
     top: 0;
