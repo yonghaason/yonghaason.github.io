@@ -19,7 +19,6 @@ nav_order: 1
       Room 829, Bldg. Crystal B<br>
       <i class="fa-solid fa-envelope"></i> yongha DOT son AT sungshin.ac.kr<br>
       <a href="/assets/pdf/Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Curriculum Vitae (PDF)</a>
-      {% if site.scholar_userid %}&middot; <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i> Google Scholar</a>{% endif %}
     </p>
     <p>
       Yongha Son is an Assistant Professor at Sungshin Women's University since March 2024.
@@ -82,7 +81,6 @@ nav_order: 1
       수정캠퍼스 B동 829호<br>
       <i class="fa-solid fa-envelope"></i> yongha DOT son AT sungshin.ac.kr<br>
       <a href="/assets/pdf/Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> 이력서 (CV, PDF)</a>
-      {% if site.scholar_userid %}&middot; <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i> Google Scholar</a>{% endif %}
     </p>
     <p>
       2024년 3월부터 성신여자대학교 조교수로 재직 중입니다.

@@ -26,7 +26,7 @@ PET Lab (성신여자대학교 융합보안공학과 손용하 교수 연구실)
 2. 교수와 짧은 면담을 진행합니다.
 3. 학기마다 **2명 내외**를 선발합니다.
 
-- 구글 폼: _(링크 추가 예정)_
+- 구글 폼: [지원서 작성하기](https://docs.google.com/forms/d/e/1FAIpQLScTBSZ0umkIGeTPnpn_CIKMYYmCtZqA3We3wOiy9TiZ9aWgww/viewform)
 - 메일: **yongha DOT son AT sungshin.ac.kr**
 
 ## 참고
