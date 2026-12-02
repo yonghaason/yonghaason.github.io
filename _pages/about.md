@@ -35,6 +35,8 @@ Our research lies at the intersection of **applied cryptography** and **cryptana
 
 If you are interested in joining our lab, please send an e-mail to <b>yongha DOT son AT sungshin.ac.kr</b> with a short introduction.
 
+- [Undergraduate research students (Dec 2 – Dec 9)](/undergrad/)
+
 </div>
 
 <div class="lang-ko" markdown="1">
@@ -59,5 +61,7 @@ If you are interested in joining our lab, please send an e-mail to <b>yongha DOT
 ### 연구실 지원
 
 연구실에 관심 있는 분은 간단한 자기소개와 함께 <b>yongha DOT son AT sungshin.ac.kr</b> 로 메일 주세요.
+
+- [학부연구생 모집 (12/02 – 12/09)](/undergrad/)
 
 </div>
