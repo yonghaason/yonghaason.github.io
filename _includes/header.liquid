@@ -43,7 +43,10 @@
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           {% for page in site.pages %}
-            {% if page.permalink == '/' %} {% assign about_title = page.title %} {% assign about_title_ko = page.title_ko %} {% endif %}
+            {% if page.permalink == '/' %}
+              {% assign about_title = page.title %}
+              {% assign about_title_ko = page.title_ko %}
+            {% endif %}
           {% endfor %}
 
           <!-- About -->
@@ -113,7 +116,13 @@
                   {%- else -%}
                     {%- assign url = p.url -%}
                   {%- endif %}
-                  <a class="nav-link" href="{{ url | relative_url }}"{% if p.nav_link %} target="_blank" rel="noopener noreferrer"{% endif %}>
+                  <a
+                    class="nav-link"
+                    href="{{ url | relative_url }}"
+                    {% if p.nav_link %}
+                      target="_blank" rel="noopener noreferrer"
+                    {% endif %}
+                  >
                     {%- if p.title_ko -%}
                       <span class="lang-en">{{ p.title }}</span><span class="lang-ko">{{ p.title_ko }}</span>
                     {%- else -%}

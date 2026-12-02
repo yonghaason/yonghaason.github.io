@@ -3,23 +3,23 @@ layout: default
 ---
 <div class="post">
   {% unless site.navbar_brand_on_home %}
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">
-      {%- if page.subtitle_ko -%}
-        <span class="lang-en">{{ page.subtitle }}</span><span class="lang-ko">{{ page.subtitle_ko }}</span>
-      {%- else -%}
-        {{ page.subtitle }}
-      {%- endif -%}
-    </p>
-  </header>
+    <header class="post-header">
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      <p class="desc">
+        {%- if page.subtitle_ko -%}
+          <span class="lang-en">{{ page.subtitle }}</span><span class="lang-ko">{{ page.subtitle_ko }}</span>
+        {%- else -%}
+          {{ page.subtitle }}
+        {%- endif -%}
+      </p>
+    </header>
   {% endunless %}
 
   <article>

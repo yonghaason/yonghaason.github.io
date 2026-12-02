@@ -5,16 +5,16 @@
 
 ## 어디를 고치면 되나
 
-| 내용 | 파일 |
-| --- | --- |
-| Home (랩 소개, 모집 안내, 뉴스) | `_pages/about.md` |
-| News 항목 | `_news/YYYY-MM-DD-slug.md` (파일 하나가 뉴스 하나) |
-| People | `_pages/people.md` |
-| Publications | `_bibliography/papers.bib` (`category = {international}` / `{domestic}` 로 구분, `selected = {true}` 면 Home에 노출) |
-| CV (메뉴에서 바로 열리는 PDF) | `assets/pdf/Curriculum_Vitae.pdf` |
-| 사이트 제목, 이름, 이메일 등 | `_config.yml` |
-| 영어/한국어 전환 | 영어는 `class="lang-en"`, 한국어는 `class="lang-ko"` 로 감싸면 상단 EN/KO 버튼으로 전환됩니다. 페이지 제목은 front matter 의 `title_ko`, `description_ko` 로 지정 |
-| 사진 | `assets/img/` |
+| 내용                            | 파일                                                                                                                                                              |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Home (랩 소개, 모집 안내, 뉴스) | `_pages/about.md`                                                                                                                                                 |
+| News 항목                       | `_news/YYYY-MM-DD-slug.md` (파일 하나가 뉴스 하나)                                                                                                                |
+| People                          | `_pages/people.md`                                                                                                                                                |
+| Publications                    | `_bibliography/papers.bib` (`category = {international}` / `{domestic}` 로 구분, `selected = {true}` 면 Home에 노출)                                              |
+| CV (메뉴에서 바로 열리는 PDF)   | `assets/pdf/Curriculum_Vitae.pdf`                                                                                                                                 |
+| 사이트 제목, 이름, 이메일 등    | `_config.yml`                                                                                                                                                     |
+| 영어/한국어 전환                | 영어는 `class="lang-en"`, 한국어는 `class="lang-ko"` 로 감싸면 상단 EN/KO 버튼으로 전환됩니다. 페이지 제목은 front matter 의 `title_ko`, `description_ko` 로 지정 |
+| 사진                            | `assets/img/`                                                                                                                                                     |
 
 ## 로컬에서 확인하기
 
